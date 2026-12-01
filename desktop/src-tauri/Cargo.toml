@@ -62,7 +62,7 @@ tauri-plugin-single-instance = "2"
 tauri-plugin-updater = "2"
 
 [target.'cfg(linux)'.dependencies]
-glib = "^0.21.5"
+glib = "^0.22.11"
 
 [patch.crates-io]
 rustls-webpki = { version = "0.103.11" }
